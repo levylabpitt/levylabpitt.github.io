@@ -3,9 +3,27 @@
   <channel>
     <title>LevyLab GitHub Repository</title>
     <description>LevyLab GitHub Repository</description>
-    <pubDate>Sat, 14 Nov 2026 14:51:23 -0500</pubDate>
+    <pubDate>Tue, 01 Dec 2026 14:08:24 -0500</pubDate>
     <link>file:///C:/Users/ansom/Documents/GitHub/levylabpitt.github.io</link>
     <atom:link href="file:///C:/Users/ansom/Documents/GitHub/levylabpitt.github.io/index.rss" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ZeroMQ Socket Library v3.7.2.116</title>
+      <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/labview-zmq/labview-zmq-3.7.2.116.bmp"&gt;&lt;br&gt;
+&lt;br&gt;
+Product: ZeroMQ Socket Library v3.7.2.116&lt;br&gt;
+Company: Martijn Jasperse&lt;br&gt;
+Release Date: Tue, 01 Dec 2026 14:08:24 -0500&lt;br&gt;
+Packager: Martijn Jasperse&lt;br&gt;
+&lt;br&gt;
+Description: LabVIEW bindings for ZeroMQ, the communication library that provides simple many-many messaging and other topologies.&lt;br&gt;
+&lt;br&gt;
+Release Notes: - lvzmq32.dll and lvzmq64.dll rebuilt from source with Visual Studio 2022 (MSVC v143) and a static C runtime, so labview-zmq no longer needs the Visual C++ 2010 redistributable (msvcr100.dll), which LabVIEW 2020 and later no longer install. Same exported functions and libzmq imports as 3.7.1&lt;br&gt;- Remove msvcr120.dll and msvcp120.dll (Visual C++ 2013 runtime) from lib\win32 and lib\win64&lt;br&gt;&lt;br&gt;*This version is a fork of labview-zmq by Martijn Jasperse, compiled by Patrick Irvin (ciozi137) with LabVIEW 2019 and VIPM 2025&lt;br&gt;
+&lt;br&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 14:08:24 -0500</pubDate>
+      <guid isPermaLink="false">labview-zmq-3.7.2.116</guid>
+      <dc:creator>Martijn Jasperse</dc:creator>
+      <link>http://labview-zmq.sf.net</link>
+    </item>
     <item>
       <title>Transport v2.7.1.66</title>
       <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/levylab_lib_transport/levylab_lib_transport-2.7.1.66.bmp"&gt;&lt;br&gt;
@@ -167,24 +185,6 @@ Release Notes: ### 3.9.0&lt;br&gt;#186/#188: gain and offset tracking, plus new 
       <guid isPermaLink="false">levylab_lib_lockin_multichannel-3.8.6.98</guid>
       <dc:creator>LevyLab</dc:creator>
       <link>https://github.com/levylabpitt/Multichannel-Lockin</link>
-    </item>
-    <item>
-      <title>RemoteControl.ZMQ v1.5.5.38</title>
-      <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/levylab_lib_remote_control_zmq/levylab_lib_remote_control_zmq-1.5.5.38.bmp"&gt;&lt;br&gt;
-&lt;br&gt;
-Product: RemoteControl.ZMQ v1.5.5.38&lt;br&gt;
-Company: LevyLab&lt;br&gt;
-Release Date: Wed, 28 Oct 2026 16:49:52 -0400&lt;br&gt;
-Packager: Patrick Irvin&lt;br&gt;
-&lt;br&gt;
-Description: Override library implementing ZMQ lazy pirate reliable request reply (RRR) protocal using RemoteControl SMO framework.&lt;br&gt;
-&lt;br&gt;
-Release Notes: ### 1.5.5&lt;br&gt;&lt;br&gt;A server (REP) now replies to a request that is not valid JSON instead of leaving the socket stuck (#9). The reply is a JSON-RPC 2.0 error: `{&amp;quot;jsonrpc&amp;quot;:&amp;quot;2.0&amp;quot;,&amp;quot;id&amp;quot;:null,&amp;quot;error&amp;quot;:{&amp;quot;code&amp;quot;:-32700,&amp;quot;message&amp;quot;:&amp;quot;Parse error&amp;quot;}}`. A request that is valid JSON but malformed (for example, missing or with an empty `method`) gets `-32600 Invalid Request`. In both cases the server keeps answering the requests that follow, so no restart is needed. Before this, a non-JSON request got no reply, and REQ/REP lockstep kept the server from answering anything else.&lt;br&gt;
-&lt;br&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 16:49:52 -0400</pubDate>
-      <guid isPermaLink="false">levylab_lib_remote_control_zmq-1.5.5.38</guid>
-      <dc:creator>LevyLab</dc:creator>
-      <link>https://github.com/levylabpitt/Instrument-Framework</link>
     </item>
   </channel>
 </rss>
