@@ -3,24 +3,24 @@
   <channel>
     <title>LevyLab GitHub Repository</title>
     <description>LevyLab GitHub Repository</description>
-    <pubDate>Tue, 01 Dec 2026 14:08:24 -0500</pubDate>
+    <pubDate>Fri, 04 Dec 2026 12:56:05 -0500</pubDate>
     <link>file:///C:/Users/ansom/Documents/GitHub/levylabpitt.github.io</link>
     <atom:link href="file:///C:/Users/ansom/Documents/GitHub/levylabpitt.github.io/index.rss" rel="self" type="application/rss+xml"/>
     <item>
-      <title>ZeroMQ Socket Library v3.7.2.116</title>
-      <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/labview-zmq/labview-zmq-3.7.2.116.bmp"&gt;&lt;br&gt;
+      <title>ZeroMQ Socket Library v3.7.2.120</title>
+      <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/labview-zmq/labview-zmq-3.7.2.120.bmp"&gt;&lt;br&gt;
 &lt;br&gt;
-Product: ZeroMQ Socket Library v3.7.2.116&lt;br&gt;
+Product: ZeroMQ Socket Library v3.7.2.120&lt;br&gt;
 Company: Martijn Jasperse&lt;br&gt;
-Release Date: Tue, 01 Dec 2026 14:08:24 -0500&lt;br&gt;
+Release Date: Fri, 04 Dec 2026 12:55:38 -0500&lt;br&gt;
 Packager: Martijn Jasperse&lt;br&gt;
 &lt;br&gt;
 Description: LabVIEW bindings for ZeroMQ, the communication library that provides simple many-many messaging and other topologies.&lt;br&gt;
 &lt;br&gt;
 Release Notes: - lvzmq32.dll and lvzmq64.dll rebuilt from source with Visual Studio 2022 (MSVC v143) and a static C runtime, so labview-zmq no longer needs the Visual C++ 2010 redistributable (msvcr100.dll), which LabVIEW 2020 and later no longer install. Same exported functions and libzmq imports as 3.7.1&lt;br&gt;- Remove msvcr120.dll and msvcp120.dll (Visual C++ 2013 runtime) from lib\win32 and lib\win64&lt;br&gt;&lt;br&gt;*This version is a fork of labview-zmq by Martijn Jasperse, compiled by Patrick Irvin (ciozi137) with LabVIEW 2019 and VIPM 2025&lt;br&gt;
 &lt;br&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 14:08:24 -0500</pubDate>
-      <guid isPermaLink="false">labview-zmq-3.7.2.116</guid>
+      <pubDate>Fri, 04 Dec 2026 12:55:38 -0500</pubDate>
+      <guid isPermaLink="false">labview-zmq-3.7.2.120</guid>
       <dc:creator>Martijn Jasperse</dc:creator>
       <link>http://labview-zmq.sf.net</link>
     </item>

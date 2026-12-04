@@ -1,0 +1,166 @@
+[Package]
+Name="labview-zmq"
+Version="3.7.2.120"
+Release=""
+ID=9e46e4ebf7b7b6f606f470bd210376ea
+File Format="vip"
+Format Version="2017"
+Display Name="ZeroMQ Socket Library"
+
+
+[Description]
+Description="LabVIEW bindings for ZeroMQ, the communication library that provides simple many-many messaging and other topologies."
+Summary="ZeroMQ for LabVIEW"
+License="BSD 3-clause"
+Copyright="Copyright (c) 2012-2021, Martijn Jasperse"
+Distribution=""
+Vendor="Martijn Jasperse"
+URL="http://labview-zmq.sf.net"
+Packager="Martijn Jasperse"
+Demo="FALSE"
+Release Notes="- lvzmq32.dll and lvzmq64.dll rebuilt from source with Visual Studio 2022 (MSVC v143) and a static C runtime, so labview-zmq no longer needs the Visual C++ 2010 redistributable (msvcr100.dll), which LabVIEW 2020 and later no longer install. Same exported functions and libzmq imports as 3.7.1\0A- Remove msvcr120.dll and msvcp120.dll (Visual C++ 2013 runtime) from lib\\win32 and lib\\win64\0A\0A*This version is a fork of labview-zmq by Martijn Jasperse, compiled by Patrick Irvin (ciozi137) with LabVIEW 2019 and VIPM 2025"
+System Package="FALSE"
+Sub Package="FALSE"
+License Agreement="TRUE"
+
+
+[LabVIEW]
+close labview before install="FALSE"
+restart labview after install="FALSE"
+skip mass compile after install="FALSE"
+install into global environment="FALSE"
+
+
+[Platform]
+Exclusive_LabVIEW_Version="LabVIEW>=19.0"
+Exclusive_LabVIEW_System="ALL"
+Exclusive_OS="Windows NT,Linux"
+
+
+[Script VIs]
+PreInstall=""
+PostInstall=""
+PreUninstall=""
+PostUninstall=""
+Verify=""
+PreBuild=""
+PostBuild=""
+
+
+[Dependencies]
+AutoReqProv=FALSE
+Requires=""
+Conflicts=""
+
+
+[Activation]
+License File=""
+Licensed Library=""
+
+
+[Files]
+Num File Groups="2"
+Sub-Packages=""
+Namespaces=""
+
+
+[File Group 0]
+Target Dir="<application>"
+Replace Mode="Always"
+Num Files=89
+File 0="vi.lib/addons/zeromq/endpoint_proto.ctl"
+File 1="vi.lib/addons/zeromq/error_type.ctl"
+File 2="vi.lib/addons/zeromq/monitor_event.ctl"
+File 3="vi.lib/addons/zeromq/poll_event_data.ctl"
+File 4="vi.lib/addons/zeromq/poll_type.ctl"
+File 5="vi.lib/addons/zeromq/socket_options.ctl"
+File 6="vi.lib/addons/zeromq/socket_type.ctl"
+File 7="vi.lib/addons/zeromq/zeromq.lvlib"
+File 8="vi.lib/addons/zeromq/zmq_bind.vi"
+File 9="vi.lib/addons/zeromq/zmq_bind_random.vi"
+File 10="vi.lib/addons/zeromq/zmq_check_term.vi"
+File 11="vi.lib/addons/zeromq/zmq_close.vi"
+File 12="vi.lib/addons/zeromq/zmq_config_curve.vi"
+File 13="vi.lib/addons/zeromq/zmq_connect.vi"
+File 14="vi.lib/addons/zeromq/zmq_context.lvclass"
+File 15="vi.lib/addons/zeromq/zmq_ctx_check.vi"
+File 16="vi.lib/addons/zeromq/zmq_ctx_create.vi"
+File 17="vi.lib/addons/zeromq/zmq_ctx_destroy.vi"
+File 18="vi.lib/addons/zeromq/zmq_curve_pair.vi"
+File 19="vi.lib/addons/zeromq/zmq_disconnect.vi"
+File 20="vi.lib/addons/zeromq/zmq_endpoint_build.vi"
+File 21="vi.lib/addons/zeromq/zmq_endpoint_split.vi"
+File 22="vi.lib/addons/zeromq/zmq_errno.vi"
+File 23="vi.lib/addons/zeromq/zmq_get_monitor.vi"
+File 24="vi.lib/addons/zeromq/zmq_getsocketopt.vi"
+File 25="vi.lib/addons/zeromq/zmq_getsocketopt_binary.vi"
+File 26="vi.lib/addons/zeromq/zmq_getsocketopt_int.vi"
+File 27="vi.lib/addons/zeromq/zmq_getsocketopt_int64.vi"
+File 28="vi.lib/addons/zeromq/zmq_has.vi"
+File 29="vi.lib/addons/zeromq/zmq_join.vi"
+File 30="vi.lib/addons/zeromq/zmq_leave.vi"
+File 31="vi.lib/addons/zeromq/zmq_libpath.vi"
+File 32="vi.lib/addons/zeromq/zmq_new_event.vi"
+File 33="vi.lib/addons/zeromq/zmq_poll.vi"
+File 34="vi.lib/addons/zeromq/zmq_poll_array.vi"
+File 35="vi.lib/addons/zeromq/zmq_poll_scalar.vi"
+File 36="vi.lib/addons/zeromq/zmq_proxy.vi"
+File 37="vi.lib/addons/zeromq/zmq_recv.vi"
+File 38="vi.lib/addons/zeromq/zmq_recv_event.vi"
+File 39="vi.lib/addons/zeromq/zmq_recv_multi.vi"
+File 40="vi.lib/addons/zeromq/zmq_recv_timeout.vi"
+File 41="vi.lib/addons/zeromq/zmq_send.vi"
+File 42="vi.lib/addons/zeromq/zmq_send_multi.vi"
+File 43="vi.lib/addons/zeromq/zmq_setsocketopt.vi"
+File 44="vi.lib/addons/zeromq/zmq_socket.lvclass"
+File 45="vi.lib/addons/zeromq/zmq_socket.vi"
+File 46="vi.lib/addons/zeromq/zmq_socket_check.vi"
+File 47="vi.lib/addons/zeromq/zmq_socket_monitor.vi"
+File 48="vi.lib/addons/zeromq/zmq_socket_set.vi"
+File 49="vi.lib/addons/zeromq/zmq_unbind.vi"
+File 50="vi.lib/addons/zeromq/zmq_version.vi"
+File 51="vi.lib/addons/zeromq/zmq_z85_decode.vi"
+File 52="vi.lib/addons/zeromq/zmq_z85_encode.vi"
+File 53="vi.lib/addons/zeromq/zmq_zap_example_globals.vi"
+File 54="vi.lib/addons/zeromq/zmq_zap_example_template.vi"
+File 55="vi.lib/addons/zeromq/zmq_zap_init.vi"
+File 56="vi.lib/addons/zeromq/zmq_zap_thread.vi"
+File 57="vi.lib/addons/zeromq/zmq_zap_verify.vi"
+File 58="vi.lib/addons/zeromq/tests/test_curve.vi"
+File 59="vi.lib/addons/zeromq/tests/test_pubsub.vi"
+File 60="vi.lib/addons/zeromq/tests/test_radio.vi"
+File 61="vi.lib/addons/zeromq/tests/test_reqrep.vi"
+File 62="vi.lib/addons/zeromq/tests/test_term2.vi"
+File 63="vi.lib/addons/zeromq/tests/test_z85.vi"
+File 64="vi.lib/addons/zeromq/tests/test_zap.vi"
+File 65="vi.lib/addons/zeromq/lib/win64/libzmq-v143-mt-4_3_5.dll"
+File 66="vi.lib/addons/zeromq/lib/win64/lvzmq64.dll"
+File 67="vi.lib/addons/zeromq/lib/win32/libzmq-v143-mt-4_3_5.dll"
+File 68="vi.lib/addons/zeromq/lib/win32/lvzmq32.dll"
+File 69="project/errors/zmq-errors.txt"
+File 70="examples/zeromq/examples/capabilities.vi"
+File 71="examples/zeromq/examples/examples.txt"
+File 72="examples/zeromq/examples/polling_events.vi"
+File 73="examples/zeromq/examples/socket_monitor.vi"
+File 74="examples/zeromq/examples/req-rep/trivial_rep.vi"
+File 75="examples/zeromq/examples/req-rep/trivial_req.vi"
+File 76="examples/zeromq/examples/req-rep/trivial_req.vit"
+File 77="examples/zeromq/examples/pub-sub/pub_multipart.vi"
+File 78="examples/zeromq/examples/pub-sub/pub_simple.vi"
+File 79="examples/zeromq/examples/pub-sub/pub_simple_recv.py"
+File 80="examples/zeromq/examples/pub-sub/pub_simple_send.py"
+File 81="examples/zeromq/examples/pub-sub/sub_multipart.vi"
+File 82="examples/zeromq/examples/pub-sub/zmq_pub.vit"
+File 83="examples/zeromq/examples/pub-sub/zmq_sub.vit"
+File 84="examples/zeromq/examples/lazy-pirate/lp-client.vi"
+File 85="examples/zeromq/examples/lazy-pirate/lp-server-events.vi"
+File 86="examples/zeromq/examples/lazy-pirate/lp-server-timeouts.vi"
+File 87="examples/zeromq/examples/lazy-pirate/lp-server.vi"
+File 88="examples/zeromq/examples/example-app/example-app.lvproj"
+
+
+[File Group 1]
+Target Dir="<vi.lib>/addons"
+Replace Mode="Always"
+Num Files=1
+File 0="functions_labview-zmq.mnu"
