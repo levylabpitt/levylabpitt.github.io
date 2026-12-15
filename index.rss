@@ -3,9 +3,27 @@
   <channel>
     <title>LevyLab GitHub Repository</title>
     <description>LevyLab GitHub Repository</description>
-    <pubDate>Mon, 14 Dec 2026 18:48:08 -0500</pubDate>
+    <pubDate>Mon, 14 Dec 2026 23:22:17 -0500</pubDate>
     <link>file:///C:/Users/ansom/Documents/GitHub/levylabpitt.github.io</link>
     <atom:link href="file:///C:/Users/ansom/Documents/GitHub/levylabpitt.github.io/index.rss" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Transport v2.8.0.67</title>
+      <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/levylab_lib_transport/levylab_lib_transport-2.8.0.67.bmp"&gt;&lt;br&gt;
+&lt;br&gt;
+Product: Transport v2.8.0.67&lt;br&gt;
+Company: Levylab&lt;br&gt;
+Release Date: Mon, 14 Dec 2026 23:22:17 -0500&lt;br&gt;
+Packager: Patrick Irvin&lt;br&gt;
+&lt;br&gt;
+Description: VIs for scripting and performing transport measurments.&lt;br&gt;&lt;br&gt;[Control Experiment]&lt;br&gt;- Control Experiment.vi&lt;br&gt;  - provides a uniform way to record information about your sample &amp;amp; device&lt;br&gt;  - record how the lockin is connected to the device&lt;br&gt;  - configure the Krohn Hite amplifier&lt;br&gt;  - set the base path for saving data&lt;br&gt;  - configure peripheral instruments&lt;br&gt;- APIs for recording sample data, instrument status&lt;br&gt;&lt;br&gt;[Transport]&lt;br&gt;Basic transport measurments:&lt;br&gt;- Lockin vs time (Lockin_time.vi)&lt;br&gt;- Lockin Sweep Mode (Lockin_sweep.vi)&lt;br&gt;&lt;br&gt;[Transport Server]&lt;br&gt;Server used for scripting and performing asynchronous transport measurments.&lt;br&gt;&lt;br&gt;
+&lt;br&gt;
+Release Notes: ### 2.8.0&lt;br&gt;&lt;br&gt;**Compatibility:**&lt;br&gt;- **Requires Multichannel Lockin 3.11.0.108 or later.** Update the lock-in package, the lock-in executable and Transport together.&lt;br&gt;- **The lock-in&#39;s filter time constant changed (Multichannel-Lockin#206).** Before 3.11 the lock-in filtered with twice the time constant that was set. It now uses the set value, so at the same TC a measurement settles twice as fast and the white noise on X and Y is about 1.4 times higher. To keep the old filtering, double the TC in your scripts and presets (the maximum is 10 s). Settled amplitudes are unchanged.&lt;br&gt;&lt;br&gt;Changes&lt;br&gt;- Relinked against Multichannel Lockin 3.11.0, Instrument Framework 1.15.15, RemoteControl.ZMQ 1.5.6, JSON-RPC 1.3.2 and labview-zmq 3.7.2.&lt;br&gt;- THz time delay: Transport sends only `Fs` and `#s` to `setSampling`. With lock-in 3.11 this no longer sets a very high output rate, which could cause growing memory use and DAQ overruns; the lock-in now chooses the output rate from the time constant. If the lock-in is running, `setSampling` stops it, applies the new timing and restarts it.&lt;br&gt;- labview-zmq 3.7.2 no longer needs the Visual C++ 2010 redistributable.&lt;br&gt;- The lock-in can now stream data to subscribers (`state`, `results`, waveforms, sweeps) on port 29169. Transport does not use the stream yet.&lt;br&gt;&lt;br&gt;Known issues&lt;br&gt;- The sampling section written to the experiment comments lists `Fs` and `#s` but not the lock-in&#39;s output rate. Use `getFsOut` to record it.&lt;br&gt;
+&lt;br&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 23:22:17 -0500</pubDate>
+      <guid isPermaLink="false">levylab_lib_transport-2.8.0.67</guid>
+      <dc:creator>Levylab</dc:creator>
+      
+    </item>
     <item>
       <title>Multichannel Lockin v3.11.0.108</title>
       <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/levylab_lib_lockin_multichannel/levylab_lib_lockin_multichannel-3.11.0.108.bmp"&gt;&lt;br&gt;
@@ -167,24 +185,6 @@ Release Notes: ### 2.7.1&lt;br&gt;- update dependency to require Multichannel Lo
       <guid isPermaLink="false">levylab_lib_transport-2.7.1.66</guid>
       <dc:creator>Levylab</dc:creator>
       
-    </item>
-    <item>
-      <title>Multichannel Lockin v3.10.5.105</title>
-      <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/levylab_lib_lockin_multichannel/levylab_lib_lockin_multichannel-3.10.5.105.bmp"&gt;&lt;br&gt;
-&lt;br&gt;
-Product: Multichannel Lockin v3.10.5.105&lt;br&gt;
-Company: LevyLab&lt;br&gt;
-Release Date: Sat, 14 Nov 2026 13:17:05 -0500&lt;br&gt;
-Packager: Patrick Irvin&lt;br&gt;
-&lt;br&gt;
-Description: Multichannel Lockin for National Instruments&#39; Dynamic Signal Acquisition hardware (4431, 4461, 4462).&lt;br&gt;- This version is configured to handle multiple cards for simultaneous, synchronized AI/AO.&lt;br&gt;- The analog outputs can be configured to output sine, square, sawtooth, or triangle functions with (swept) DC offsets.&lt;br&gt;- Each of the analog inputs can be demodulated at multiple frequencies.&lt;br&gt;
-&lt;br&gt;
-Release Notes: ### 3.10.5&lt;br&gt;&lt;br&gt;#200: measureInputOffset honors &amp;quot;channels&amp;quot; (1-based; empty = all). Only the listed AO channels are zeroed according to &amp;quot;zero&amp;quot; (both, ac, dc, none) and only the listed AI channels get a new InputOffset; other channels are left unchanged. Fixes the empty-list case, which skipped the wait for the outputs to reach zero, and channel numbers above the AO count, which could stall the measurement until the timeout.&lt;br&gt;&lt;br&gt;#199 (part 1): internal reorganization, mainly to speed up builds.&lt;br&gt;- Public typedefs (AO/AI/REF/Sweep/DAQ configuration, API command clusters) moved out of the Instrument.DAQ and Instrument.Lockin classes into a new class-free library, Lockin.Typedefs.lvlib, so code that uses them no longer loads the whole acquisition engine.&lt;br&gt;- Lockin.Utilities.lvlib moved out of Instrument.Lockin.lvlib.&lt;br&gt;- Test and sandbox VIs removed from the shipped classes (moved to Tests\ or deleted); Caraya is no longer a runtime dependency.&lt;br&gt;- Typedef labels are unchanged, so the JSON/ZMQ wire protocol is unchanged. Qualified names did change: LabVIEW code that links this package (e.g. Transport) must be relinked against this version.&lt;br&gt;
-&lt;br&gt;</description>
-      <pubDate>Sat, 14 Nov 2026 13:17:05 -0500</pubDate>
-      <guid isPermaLink="false">levylab_lib_lockin_multichannel-3.10.5.105</guid>
-      <dc:creator>LevyLab</dc:creator>
-      <link>https://github.com/levylabpitt/Multichannel-Lockin</link>
     </item>
   </channel>
 </rss>
