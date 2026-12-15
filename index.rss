@@ -3,9 +3,27 @@
   <channel>
     <title>LevyLab GitHub Repository</title>
     <description>LevyLab GitHub Repository</description>
-    <pubDate>Mon, 14 Dec 2026 23:22:17 -0500</pubDate>
+    <pubDate>Tue, 15 Dec 2026 00:12:39 -0500</pubDate>
     <link>file:///C:/Users/ansom/Documents/GitHub/levylabpitt.github.io</link>
     <atom:link href="file:///C:/Users/ansom/Documents/GitHub/levylabpitt.github.io/index.rss" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PPMS Monitor and Control v1.13.0.36</title>
+      <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/levylab_lib_ppms_instrument/levylab_lib_ppms_instrument-1.13.0.36.bmp"&gt;&lt;br&gt;
+&lt;br&gt;
+Product: PPMS Monitor and Control v1.13.0.36&lt;br&gt;
+Company: LevyLab&lt;br&gt;
+Release Date: Tue, 15 Dec 2026 00:12:39 -0500&lt;br&gt;
+Packager: Patrick Irvin&lt;br&gt;
+&lt;br&gt;
+Description: Monitor and Control application inheritng from Instrument Framework and SMO&lt;br&gt;- Log instrument status to the PGSQL database.&lt;br&gt;- UI and API for controlling magnet field, temperature, and rotator angle (PPMS2 only)&lt;br&gt;
+&lt;br&gt;
+Release Notes: ### 1.13.0&lt;br&gt;&lt;br&gt;Built with Instrument Framework 1.15.15, RemoteControl.ZMQ 1.5.6, JSON-RPC 1.3.2 and labview-zmq 3.7.2. 1.12.4 was built with Instrument Framework 1.15.13, RemoteControl.ZMQ 1.3.7 and JSON-RPC 1.2.6.&lt;br&gt;&lt;br&gt;**Compatibility (scripts that send commands to PPMS):**&lt;br&gt;- **Errors are now sent as JSON-RPC errors.** Before, an unsupported or failed command (for example error 4001 &amp;quot;command not supported&amp;quot;) got an empty result with no error. Python clients now get an `error` member instead of `None`, and LabVIEW clients get the error on error out with its original code. Check scripts that relied on the empty result.&lt;br&gt;- A reply to a command that returns nothing now includes `&amp;quot;result&amp;quot;: null`, as JSON-RPC 2.0 requires.&lt;br&gt;&lt;br&gt;Fixes&lt;br&gt;- A request that is not valid JSON gets a &amp;quot;Parse error&amp;quot; reply (-32700), and a request without a `method` gets &amp;quot;Invalid Request&amp;quot; (-32600). PPMS keeps answering the requests that follow. Before, a request that was not valid JSON got no reply, and PPMS stopped answering every command until it was restarted.&lt;br&gt;- No more LabVIEW crashes (&amp;quot;ZeroMQ Abort&amp;quot;, then error 1097) when a client retries while PPMS is down or restarting.&lt;br&gt;- A request that gets no reply returns error 123 (timeout) instead of an empty reply with no error.&lt;br&gt;- PPMS exits cleanly when closed. Fixed a hang in `zmq_ctx_destroy` after a timeout, error 5559 (&amp;quot;ZMQ context owner did not start&amp;quot;), and an error 4 dialog on close when ZMQ diagnostic logging is on.&lt;br&gt;- LabVIEW programs that use the PPMS API no longer leak a connection when they call Open on an instrument that is already open (Instrument-Framework#201). Repeated Opens could crash LabVIEW after about 160 sockets.&lt;br&gt;- No longer needs the Visual C++ 2010 redistributable.&lt;br&gt;- `getTemperature` now defaults to channel -1 (Instrument Type 1.2.3). PPMS has one temperature reading and ignores the channel, so nothing changes.&lt;br&gt;&lt;br&gt;Known issues&lt;br&gt;- Rarely, PPMS cannot quit and LabVIEW shows &amp;quot;Resetting VI&amp;quot; (RemoteControl.ZMQ#3). End it from Task Manager.&lt;br&gt;- Since 1.12.2.33 the package installs on 64-bit LabVIEW, but 64-bit LabVIEW cannot talk to MultiVu directly. The PPMS application is built as 32-bit.&lt;br&gt;
+&lt;br&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 00:12:39 -0500</pubDate>
+      <guid isPermaLink="false">levylab_lib_ppms_instrument-1.13.0.36</guid>
+      <dc:creator>LevyLab</dc:creator>
+      <link>https://github.com/levylabpitt/PPMS-Monitor-and-Control</link>
+    </item>
     <item>
       <title>Transport v2.8.0.67</title>
       <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/levylab_lib_transport/levylab_lib_transport-2.8.0.67.bmp"&gt;&lt;br&gt;
@@ -167,24 +185,6 @@ Release Notes: - lvzmq32.dll and lvzmq64.dll rebuilt from source with Visual Stu
       <guid isPermaLink="false">labview-zmq-3.7.2.120</guid>
       <dc:creator>Martijn Jasperse</dc:creator>
       <link>http://labview-zmq.sf.net</link>
-    </item>
-    <item>
-      <title>Transport v2.7.1.66</title>
-      <description>&lt;img alt="" src="file:///C:/Users/ansom/Documents/GitHub/packages/levylab_lib_transport/levylab_lib_transport-2.7.1.66.bmp"&gt;&lt;br&gt;
-&lt;br&gt;
-Product: Transport v2.7.1.66&lt;br&gt;
-Company: Levylab&lt;br&gt;
-Release Date: Sat, 14 Nov 2026 14:51:23 -0500&lt;br&gt;
-Packager: Patrick Irvin&lt;br&gt;
-&lt;br&gt;
-Description: VIs for scripting and performing transport measurments.&lt;br&gt;&lt;br&gt;[Control Experiment]&lt;br&gt;- Control Experiment.vi&lt;br&gt;  - provides a uniform way to record information about your sample &amp;amp; device&lt;br&gt;  - record how the lockin is connected to the device&lt;br&gt;  - configure the Krohn Hite amplifier&lt;br&gt;  - set the base path for saving data&lt;br&gt;  - configure peripheral instruments&lt;br&gt;- APIs for recording sample data, instrument status&lt;br&gt;&lt;br&gt;[Transport]&lt;br&gt;Basic transport measurments:&lt;br&gt;- Lockin vs time (Lockin_time.vi)&lt;br&gt;- Lockin Sweep Mode (Lockin_sweep.vi)&lt;br&gt;&lt;br&gt;[Transport Server]&lt;br&gt;Server used for scripting and performing asynchronous transport measurments.&lt;br&gt;&lt;br&gt;
-&lt;br&gt;
-Release Notes: ### 2.7.1&lt;br&gt;- update dependency to require Multichannel Lockin 1.10.5.105&lt;br&gt;
-&lt;br&gt;</description>
-      <pubDate>Sat, 14 Nov 2026 14:51:23 -0500</pubDate>
-      <guid isPermaLink="false">levylab_lib_transport-2.7.1.66</guid>
-      <dc:creator>Levylab</dc:creator>
-      
     </item>
   </channel>
 </rss>
